@@ -1,0 +1,29 @@
+{
+  "properties": [
+    {
+      "name": "app.onec.base-url",
+      "type": "java.lang.String",
+      "description": "Base URL of the 1C HTTP service. Usually set via --base; YAML defaults are placeholders."
+    },
+    {
+      "name": "app.onec.dump-dir",
+      "type": "java.lang.String",
+      "description": "Root of DumpConfigToFiles (.bsl search). Usually set via --dump."
+    },
+    {
+      "name": "app.onec.reindex",
+      "type": "java.lang.Boolean",
+      "description": "If true, rebuild the Lucene index under <dump-dir>/.index on startup. Overridden by --reindex."
+    },
+    {
+      "name": "app.onec.http-user",
+      "type": "java.lang.String",
+      "description": "HTTP Basic username for the 1C published HTTP service. Empty = no Authorization header. Prefer env APP_ONEC_HTTP_USER."
+    },
+    {
+      "name": "app.onec.http-password",
+      "type": "java.lang.String",
+      "description": "HTTP Basic password. Used only when http-user is set. Prefer env APP_ONEC_HTTP_PASSWORD."
+    }
+  ]
+}

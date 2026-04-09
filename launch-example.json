@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "MCP 1C Server (stdio)",
+      "request": "launch",
+      "mainClass": "dev.mcp.onec.Mcp1cApplication",
+      "projectName": "mcp-1c-server",
+      "args": [
+        "--base",
+        "http://localhost/your-base/hs/your_http_service",
+        "--dump",
+        "C:\\path\\to\\DumpConfigToFiles",
+        "--reindex"
+      ],
+      "vmArgs": "-Dspring.ai.mcp.server.stdio=true"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+spring:
+  main:
+    banner-mode: "off"
+    web-application-type: none
+  ai:
+    mcp:
+      server:
+        name: mcp-1c-server
+        version: 0.1.0
+        type: SYNC
+        stdio: true
+        capabilities:
+          tool: true
+          resource: false
+          prompt: false
+          completion: false
+
+app:
+  onec:
+    base-url: "http://localhost/privod2025/hs/mcp"
+    # Basic для HTTP-сервиса 1С; пусто — без заголовка Authorization
+    http-user: "Admin"
+    http-password: ""
+    dump-dir: ""
+    reindex: false
+
+logging:
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %5p [%t] %logger{36} - %m%n"
